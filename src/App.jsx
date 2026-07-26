@@ -28,6 +28,9 @@ export const App = () => {
   const handleNavigate = (page) => {
     setCurrentPage(page);
   };
+  <div>
+    heloo
+  </div>
 
   const handleAddJob = () => {
     setCurrentPage('add');
